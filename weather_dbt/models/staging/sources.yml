@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: weather_raw
+    database: project-3a72bd62-c0c6-4380-bf1
+    schema: weather_raw
+    tables:
+      - name: weather_observations

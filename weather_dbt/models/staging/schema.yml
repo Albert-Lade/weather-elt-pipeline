@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: stg_weather_observations
+    description: "Cleaned weather observations, one row per API pull per city."
+    columns:
+      - name: city
+        description: "City name."
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Portland', 'Seattle', 'Raleigh', 'Minneapolis', 'Charlotte']
+
+      - name: fetched_at
+        description: "UTC timestamp of when the reading was pulled."
+        tests:
+          - not_null
+
+      - name: temperature_2m
+        description: "Current temperature in Celsius."
+        tests:
+          - not_null
+
+      - name: latitude
+        description: "Latitude of the observation point."
+        tests:
+          - not_null
+
+      - name: longitude
+        description: "Longitude of the observation point."
+        tests:
+          - not_null

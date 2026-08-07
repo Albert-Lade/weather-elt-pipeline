@@ -1,0 +1,82 @@
+[0m16:29:55.975566 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A6C706750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A6FA1EC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A71158D50>]}
+
+
+============================== 16:29:55.979602 | c401d800-e37f-4cc4-bc3b-46113b05ebe6 ==============================
+[0m16:29:55.979602 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:29:55.979602 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\djlad\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init weather_dbt', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m16:29:55.997609 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\djlad\.dbt
+[0m16:29:56.000784 [debug] [MainThread]: Starter project path: C:\Users\djlad\Documents\weather_pipeline\venv\Lib\site-packages\dbt\include\starter_project
+[0m16:29:56.017307 [info ] [MainThread]: Setting up your profile.
+[0m16:38:00.769131 [info ] [MainThread]: Profile weather_dbt written to C:\Users\djlad\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m16:38:00.772529 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m16:38:00.773534 [info ] [MainThread]: dbt version: 1.12.0
+[0m16:38:00.773534 [info ] [MainThread]: python version: 3.11.0
+[0m16:38:00.773534 [info ] [MainThread]: python path: C:\Users\djlad\Documents\weather_pipeline\venv\Scripts\python.exe
+[0m16:38:00.774885 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m16:38:00.856688 [info ] [MainThread]: Using profiles dir at C:\Users\djlad\.dbt
+[0m16:38:00.857692 [info ] [MainThread]: Using profiles.yml file at C:\Users\djlad\.dbt\profiles.yml
+[0m16:38:00.857692 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\djlad\Documents\weather_pipeline\weather_dbt\dbt_project.yml
+[0m16:38:00.858696 [info ] [MainThread]: adapter type: bigquery
+[0m16:38:00.858696 [info ] [MainThread]: adapter version: 1.12.0
+[0m16:38:00.997922 [info ] [MainThread]: Configuration:
+[0m16:38:00.998924 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:38:01.000004 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:38:01.000004 [info ] [MainThread]: Required dependencies:
+[0m16:38:01.001009 [debug] [MainThread]: Executing "git --help"
+[0m16:38:01.007127 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m16:38:01.007127 [info ] [MainThread]: Connection:
+[0m16:38:01.008415 [info ] [MainThread]:   method: oauth
+[0m16:38:01.008415 [info ] [MainThread]:   database: project-3a72bd62-c0c6-4380-bf1
+[0m16:38:01.009443 [info ] [MainThread]:   execution_project: project-3a72bd62-c0c6-4380-bf1
+[0m16:38:01.009443 [info ] [MainThread]:   schema: weather_staging
+[0m16:38:01.009443 [info ] [MainThread]:   location: US
+[0m16:38:01.010511 [info ] [MainThread]:   priority: interactive
+[0m16:38:01.010511 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m16:38:01.011518 [info ] [MainThread]:   reservation: None
+[0m16:38:01.011518 [info ] [MainThread]:   impersonate_service_account: None
+[0m16:38:01.011518 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m16:38:01.012799 [info ] [MainThread]:   job_retries: 1
+[0m16:38:01.012799 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m16:38:01.012799 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m16:38:01.013968 [info ] [MainThread]:   job_link_info_level_log: False
+[0m16:38:01.013968 [info ] [MainThread]:   timeout_seconds: 300
+[0m16:38:01.014972 [info ] [MainThread]:   client_id: None
+[0m16:38:01.014972 [info ] [MainThread]:   token_uri: None
+[0m16:38:01.014972 [info ] [MainThread]:   compute_region: None
+[0m16:38:01.015975 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m16:38:01.015975 [info ] [MainThread]:   gcs_bucket: None
+[0m16:38:01.016991 [info ] [MainThread]:   dataproc_batch: None
+[0m16:38:01.016991 [info ] [MainThread]: Registered adapter: bigquery=1.12.0
+[0m16:38:01.594606 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m16:38:01.595609 [debug] [MainThread]: On debug: select 1 as id
+[0m16:38:01.595609 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:38:03.223928 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=project-3a72bd62-c0c6-4380-bf1&j=bq:US:49db0d4a-0c48-471b-87fc-7f083a403237&page=queryresults
+[0m16:38:03.492307 [debug] [MainThread]: SQL status: OK in 0.268 seconds
+[0m16:38:03.880855 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:38:03.881856 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:38:03.882856 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m16:38:03.882856 [info ] [MainThread]: Your new dbt project "weather_dbt" was created!
+Initialized new project in C:\Users\djlad\Documents\weather_pipeline\weather_dbt\weather_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:38:03.883856 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m16:38:03.884856 [debug] [MainThread]: Command `dbt init` succeeded at 16:38:03.884856 after 488.08 seconds
+[0m16:38:03.884856 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m16:38:03.885857 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A6FB27550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A6FA1EC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A711F3B50>]}
+[0m16:38:03.885857 [debug] [MainThread]: Flushing usage events
+[0m16:38:04.304698 [debug] [MainThread]: An error was encountered while trying to flush usage events
